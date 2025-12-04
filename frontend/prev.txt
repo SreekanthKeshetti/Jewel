@@ -1,0 +1,203 @@
+/* Import Fonts: Playfair Display (Elegant) & Lato (Clean) */
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;600;700&display=swap");
+
+:root {
+  /* Premium Color Palette */
+  --primary-color: #d4af37; /* Metallic Gold */
+  --secondary-color: #1a1a1a; /* Soft Black */
+
+  /*--background-light: #f9f9f9; Off-white/Cream*/
+  --background-light: #fff;
+  --text-dark: #333333;
+  --text-light: #f5f5f5;
+  --border-color: #e5e5e5;
+
+  /* Fonts */
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Lato", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background-color: var(--background-light);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  color: var(--secondary-color);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+// TANISHQ CODE:
+/* =========================================
+   1. IMPORT FONTS
+   ========================================= 
+   Playfair Display: For elegant headings (Luxury)
+   Nunito Sans: For clean, modern body text (Readability) 
+*/
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;500;700&display=swap');
+
+/* =========================================
+   2. GLOBAL VARIABLES (THE TANISHQ PALETTE)
+   ========================================= */
+:root {
+  /* --- Brand Colors --- */
+  /* The signature deep maroon/burgundy used by Tanishq */
+  --primary-color: #832729; 
+  
+  /* A muted, sophisticated gold (not bright yellow) */
+  --gold-accent: #cfaa56;  
+  --gold-hover: #b8962e;
+
+  /* --- Text Colors --- */
+  --secondary-color: #2a2a2a; /* Soft charcoal black for headings */
+  --text-dark: #4a4a4a;       /* Dark grey for body text (softer than black) */
+  --text-light: #757575;      /* Light grey for meta text */
+  --text-white: #ffffff;
+
+  /* --- Backgrounds --- */
+  --background-light: #ffffff;
+  --background-off-white: #fdfbf7; /* A very faint warm pearl/cream color */
+  --background-subtle: #f5f5f5;
+
+  /* --- Borders --- */
+  --border-color: #e8e8e8;
+
+  /* --- Fonts --- */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Nunito Sans', sans-serif;
+}
+
+/* =========================================
+   3. RESET & BASE STYLES
+   ========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background-color: var(--background-light);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================
+   4. TYPOGRAPHY
+   ========================================= */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--secondary-color);
+  font-weight: 600; /* Tanishq uses slightly bolder headings */
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.75rem; }
+
+p {
+  margin-bottom: 1rem;
+  font-weight: 300; /* Lighter weight looks more premium */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Links inside paragraphs or text blocks */
+p a {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+p a:hover {
+  color: var(--gold-accent);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* =========================================
+   5. UI ELEMENTS & UTILITIES
+   ========================================= */
+
+/* Buttons - Matching Tanishq's pill or sharp styles */
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+/* Custom Scrollbar for a polished look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-accent);
+}
+
+/* Selection Color (When user highlights text) */
+::selection {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+/* Helper Class for Gold Text */
+.text-gold {
+  color: var(--gold-accent) !important;
+}
+
+/* Helper Class for Maroon Text */
+.text-brand {
+  color: var(--primary-color) !important;
+}
+
+
+
+
+
+
+mongodb+srv://sree1999:<db_password>@pmj.hy58clo.mongodb.net/?appName=PMJ
+npm install mongodb

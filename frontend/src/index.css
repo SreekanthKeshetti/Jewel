@@ -1,0 +1,52 @@
+/* Import Fonts: Playfair Display (Elegant) & Lato (Clean) */
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;600;700&display=swap");
+
+:root {
+  /* Premium Color Palette */
+  --primary-color: #d4af37; /* Metallic Gold */
+  --secondary-color: #1a1a1a; /* Soft Black */
+
+  /*--background-light: #f9f9f9; Off-white/Cream*/
+  --background-light: #fff;
+  --text-dark: #333333;
+  --text-light: #f5f5f5;
+  --border-color: #e5e5e5;
+
+  /* Fonts */
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Lato", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background-color: var(--background-light);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  color: var(--secondary-color);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
